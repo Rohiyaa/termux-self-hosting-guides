@@ -251,7 +251,7 @@ chmod +x /data/data/com.termux/files/home/hostings/FreeSongs/start-cloudflared.s
 
 ## Step 5: MuxPilot (`mux-pilot`) aur service wrapper (`script.sh`) setup karein
 
-**[MuxPilot](https://github.com/RohitSingh-04/mux-pilot)** Termux utility scripts aur boot persistence manage karta hai. Config path `/data/data/com.termux/files/home/termux-utils/config.yaml` hai. Schema aur multiple apps ke baare mein [official configuration guide](https://github.com/RohitSingh-04/mux-pilot/blob/main/docs/config-yaml-setup.md) dekhein.
+**[MuxPilot](https://github.com/Rohiyaa/mux-pilot)** Termux utility scripts aur boot persistence manage karta hai. Config path `/data/data/com.termux/files/home/termux-utils/config.yaml` hai. Schema aur multiple apps ke baare mein [official configuration guide](https://github.com/Rohiyaa/mux-pilot/blob/main/docs/config-yaml-setup.md) dekhein.
 
 ### 1. `config.yaml` configure karein
 
@@ -352,12 +352,12 @@ Reboot persistence ke liye:
 
 ## Saath mein istemal ki ja sakne wali Termux utilities
 
-- **[Battery Manager (`RohitSingh-04/Battery-Manager`)](https://github.com/RohitSingh-04/Battery-Manager):** Device ki battery setup aur charging manage karne ki utility.
-- **[SSH Manager (`RohitSingh-04/SSH-Manager`)](https://github.com/RohitSingh-04/SSH-Manager):** OpenSSH setup aur management ke liye single-click utility.
+- **[Battery Manager (`Rohiyaa/Battery-Manager`)](https://github.com/Rohiyaa/Battery-Manager):** Device ki battery setup aur charging manage karne ki utility.
+- **[SSH Manager (`Rohiyaa/SSH-Manager`)](https://github.com/Rohiyaa/SSH-Manager):** OpenSSH setup aur management ke liye single-click utility.
 
 ---
 
 **Credits:**
 
-- [github.com/RohitSingh-04](https://github.com/RohitSingh-04)
+- [github.com/Rohiyaa](https://github.com/Rohiyaa)
 - [rohiyaa.tech](https://rohiyaa.tech)

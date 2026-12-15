@@ -284,7 +284,7 @@ chmod +x /data/data/com.termux/files/home/hostings/FreeSongs/start-cloudflared.s
 
 ## Step 5: Set Up MuxPilot (`mux-pilot`) & Service Wrapper (`script.sh`)
 
-**[MuxPilot](https://github.com/RohitSingh-04/mux-pilot)** orchestrates Termux utility scripts and boot persistence using `/data/data/com.termux/files/home/termux-utils/config.yaml`. See the official configuration documentation at **[`docs/config-yaml-setup.md`](https://github.com/RohitSingh-04/mux-pilot/blob/main/docs/config-yaml-setup.md)** for full details on schema options and multi-app setups.
+**[MuxPilot](https://github.com/Rohiyaa/mux-pilot)** orchestrates Termux utility scripts and boot persistence using `/data/data/com.termux/files/home/termux-utils/config.yaml`. See the official configuration documentation at **[`docs/config-yaml-setup.md`](https://github.com/Rohiyaa/mux-pilot/blob/main/docs/config-yaml-setup.md)** for full details on schema options and multi-app setups.
 
 ### 1. Configure `config.yaml`
 
@@ -394,7 +394,7 @@ tail -n 30 /data/data/com.termux/files/home/logs/gunicorn.log /data/data/com.ter
 
 For reboot persistence:
 
-* Set `boot_persistent: true` in `config.yaml` and run your **MuxPilot** (`[github.com/RohitSingh-04/mux-pilot](https://github.com/RohitSingh-04/mux-pilot)`) boot runner on device startup so entries with `boot_persistent: true` execute automatically.
+* Set `boot_persistent: true` in `config.yaml` and run your **MuxPilot** (`[github.com/Rohiyaa/mux-pilot](https://github.com/Rohiyaa/mux-pilot)`) boot runner on device startup so entries with `boot_persistent: true` execute automatically.
 
 
 * If you also use `termux-wake-lock` in your boot flow, keep the device plugged in or on a stable charger so Termux and network daemons stay awake across reboots.
@@ -403,12 +403,12 @@ For reboot persistence:
 
 ## Companion Termux Utilities
 
-* **[Battery Manager (`RohitSingh-04/Battery-Manager`)](https://github.com/RohitSingh-04/Battery-Manager):** Utility for battery setup and charging management on your device.
-* **[SSH Manager (`RohitSingh-04/SSH-Manager`)](https://github.com/RohitSingh-04/SSH-Manager):** Single-click utility for OpenSSH setup and management.
+* **[Battery Manager (`Rohiyaa/Battery-Manager`)](https://github.com/Rohiyaa/Battery-Manager):** Utility for battery setup and charging management on your device.
+* **[SSH Manager (`Rohiyaa/SSH-Manager`)](https://github.com/Rohiyaa/SSH-Manager):** Single-click utility for OpenSSH setup and management.
 
 ---
 
 **Credits:**
 
-* [github.com/RohitSingh-04](https://github.com/RohitSingh-04)
+* [github.com/Rohiyaa](https://github.com/Rohiyaa)
 * [https://rohiyaa.tech](https://rohiyaa.tech)
